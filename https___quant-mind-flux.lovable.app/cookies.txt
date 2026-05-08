@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+lovable.app	TRUE	/	FALSE	1999999999	__cf_bm	VXSDEd9am.NNrP4ubKh8GuYCB.majRK_kdimeniuZis-1778214209.4362345-1.0.1.1-cCPtOGyhNsRyYWe246JCMg7aR_J1lOEOmq0XgieWG3dZQBy1GuZsEe67FX4INVqEXQVHaWlPPPCYsjDlEKnSTBPKnlbyp4QkV16QKY1BAk6PmvgW6H_8wfB.JB9Hg3Ia
+
